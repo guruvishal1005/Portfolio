@@ -61,52 +61,59 @@ export default function Navbar() {
     `transition-colors hover:text-white ${active === id ? "text-white" : "text-gray"}`;
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-40 transition-colors duration-300 ${
-        scrolled ? "border-b border-gray/10 bg-bg/90 backdrop-blur-sm" : "bg-transparent"
-      }`}
-    >
-      <nav
-        aria-label="Main"
-        className="container-px flex h-[72px] items-center justify-between"
+    <>
+      <header
+        className={`fixed inset-x-0 top-0 z-40 transition-colors duration-300 ${
+          scrolled
+            ? "border-b border-gray/10 bg-bg/90 backdrop-blur-sm"
+            : "bg-transparent"
+        }`}
       >
-        <a
-          href="#home"
-          className="flex items-center gap-2 text-base font-bold text-white"
+        <nav
+          aria-label="Main"
+          className="container-px flex h-[72px] items-center justify-between"
         >
-          <LogoMark className="h-5 w-5 text-accent" />
-          {profile.shortName}
-        </a>
+          <a
+            href="#home"
+            className="flex items-center gap-2 text-base font-bold text-white"
+          >
+            <LogoMark className="h-5 w-5 text-accent" />
+            {profile.shortName}
+          </a>
 
-        <ul className="hidden items-center gap-6 lg:flex">
-          {navLinks.map((link) => (
-            <li key={link.id}>
-              <a
-                href={`#${link.id}`}
-                aria-current={active === link.id ? "true" : undefined}
-                className={`text-sm ${linkClass(link.id)}`}
-              >
-                <span className="text-accent">#</span>
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+          <ul className="hidden items-center gap-6 lg:flex">
+            {navLinks.map((link) => (
+              <li key={link.id}>
+                <a
+                  href={`#${link.id}`}
+                  aria-current={active === link.id ? "true" : undefined}
+                  className={`text-sm ${linkClass(link.id)}`}
+                >
+                  <span className="text-accent">#</span>
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
 
-        <button
-          type="button"
-          aria-label="Open menu"
-          aria-expanded={open}
-          aria-controls="mobile-menu"
-          onClick={() => setOpen(true)}
-          className="text-white lg:hidden"
-        >
-          <MenuIcon className="h-7 w-7" />
-        </button>
-      </nav>
+          <button
+            type="button"
+            aria-label="Open menu"
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            onClick={() => setOpen(true)}
+            className="text-white lg:hidden"
+          >
+            <MenuIcon className="h-7 w-7" />
+          </button>
+        </nav>
+      </header>
 
-      {/* Mobile overlay menu. `inert` keeps its links out of the tab order and
-          away from screen readers while it is closed. */}
+      {/* Mobile overlay menu. It sits outside the header on purpose: the
+          header's backdrop blur would otherwise trap this fixed overlay inside
+          the 72px header bar once the page is scrolled. `inert` keeps its
+          links out of the tab order and away from screen readers while it is
+          closed. */}
       <div
         id="mobile-menu"
         role="dialog"
@@ -146,6 +153,6 @@ export default function Navbar() {
           ))}
         </ul>
       </div>
-    </header>
+    </>
   );
 }

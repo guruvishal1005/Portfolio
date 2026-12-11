@@ -22,7 +22,7 @@ export default function Projects() {
             rel="noopener noreferrer"
             className="text-sm text-white transition-colors hover:text-accent"
           >
-            <span className="hidden sm:inline">View all </span>~~&gt;
+            <span aria-hidden="true">View all ~~&gt;</span>
             <span className="sr-only">View all projects on GitHub</span>
           </a>
         }
