@@ -20,9 +20,10 @@ export default function Projects() {
             href="https://github.com/guruvishal1005"
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden text-sm text-white transition-colors hover:text-accent sm:inline"
+            className="text-sm text-white transition-colors hover:text-accent"
           >
-            View all ~~&gt;
+            <span className="hidden sm:inline">View all </span>~~&gt;
+            <span className="sr-only">View all projects on GitHub</span>
           </a>
         }
       />
@@ -51,9 +52,13 @@ export default function Projects() {
             </div>
 
             {/* Tags */}
-            <div className="border-y border-gray/40 px-5 py-2 text-sm text-gray">
-              {project.tags.join(" ")}
-            </div>
+            <ul className="flex flex-wrap gap-2 border-y border-gray/40 px-5 py-3" aria-label="Tech stack">
+              {project.tags.map((tag) => (
+                <li key={tag} className="chip">
+                  {tag}
+                </li>
+              ))}
+            </ul>
 
             {/* Body */}
             <div className="flex flex-1 flex-col px-5 py-5">
@@ -81,6 +86,7 @@ export default function Projects() {
                     }
                   >
                     {link.label} <ExternalIcon className="h-4 w-4" />
+                    <span className="sr-only"> for {project.title} (opens in a new tab)</span>
                   </a>
                 ))}
               </div>

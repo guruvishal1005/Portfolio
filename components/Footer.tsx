@@ -30,7 +30,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold text-white">Media</h4>
+            <h2 className="font-semibold text-white">Find me on</h2>
             <div className="mt-3 flex items-center gap-4">
               <a
                 href={profile.socials.github}
@@ -64,7 +64,7 @@ export default function Footer() {
         </div>
 
         <p className="mt-10 text-center text-sm text-gray">
-          © {new Date().getFullYear()} {profile.name}. built with Love and
+          © {new Date().getFullYear()} {profile.name}. Built with love and
           coffee.
         </p>
       </div>

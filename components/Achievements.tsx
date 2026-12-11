@@ -1,10 +1,11 @@
-import { achievements } from "@/data/portfolio";
+import { achievements, type Achievement } from "@/data/portfolio";
 import SectionHeader from "./SectionHeader";
+import { CodeIcon, RocketIcon, TrophyIcon } from "./icons";
 
-const iconMap: Record<string, string> = {
-  trophy: "🏆",
-  code: "💻",
-  rocket: "🚀",
+const iconMap: Record<Achievement["icon"], typeof TrophyIcon> = {
+  trophy: TrophyIcon,
+  code: CodeIcon,
+  rocket: RocketIcon,
 };
 
 export default function Achievements() {
@@ -12,17 +13,22 @@ export default function Achievements() {
     <section className="container-px mt-28">
       <SectionHeader id="achievements" title="achievements" />
 
-      <div className="mt-10 grid gap-6 sm:grid-cols-2">
-        {achievements.map((item) => (
-          <div
-            key={item.text}
-            className="flex items-start gap-4 border border-gray/40 p-5 transition-colors hover:border-accent/70"
-          >
-            <span className="text-2xl leading-none">{iconMap[item.icon] ?? "•"}</span>
-            <p className="text-sm text-gray">{item.text}</p>
-          </div>
-        ))}
-      </div>
+      <ul className="mt-10 grid gap-6 sm:grid-cols-2">
+        {achievements.map((item) => {
+          const Icon = iconMap[item.icon];
+          return (
+            <li
+              key={item.text}
+              className="flex items-start gap-4 border border-gray/40 p-5 transition-colors hover:border-accent/70"
+            >
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center border border-accent/60">
+                <Icon className="h-5 w-5 text-accent" />
+              </span>
+              <p className="self-center text-sm text-gray">{item.text}</p>
+            </li>
+          );
+        })}
+      </ul>
     </section>
   );
 }

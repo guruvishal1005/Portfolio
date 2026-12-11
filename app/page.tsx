@@ -15,7 +15,7 @@ export default function Home() {
     <>
       <Navbar />
       <SocialSidebar />
-      <main className="overflow-x-hidden pb-4">
+      <main id="main" className="overflow-x-hidden pb-4">
         <Hero />
         <Quote />
         <Projects />

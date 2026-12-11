@@ -25,7 +25,7 @@ export default function About() {
             {interests.map((interest) => (
               <li
                 key={interest}
-                className="border border-gray/40 px-3 py-1 text-sm text-gray transition-colors hover:border-accent/70 hover:text-white"
+                className="chip px-3 py-1 text-sm hover:border-accent/70 hover:text-white"
               >
                 {interest}
               </li>
@@ -38,9 +38,9 @@ export default function About() {
           <DotsGrid className="absolute -right-4 bottom-10 z-0 h-16 w-20" />
           <div className="relative z-10 overflow-hidden border border-gray/30">
             <Image
-              src="/profile-about.png"
+              src="/profile-about.webp"
               alt="Guru Vishal"
-              width={420}
+              width={544}
               height={540}
               className="h-auto w-full object-cover"
             />

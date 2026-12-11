@@ -1,3 +1,5 @@
+export const siteUrl = "https://www.guruvishal.com";
+
 export const profile = {
   name: "Guru Vishal",
   shortName: "Vishal",
@@ -24,7 +26,7 @@ export const quote = {
 export const aboutParagraphs = [
   "Software Engineer focused on building scalable applications, AI-driven products, and secure digital solutions.",
   "Skilled in full-stack development, AI, cybersecurity, and modern software engineering.",
-  "Hackathon winner, competitive programmer, and technology enthusiast passionate about solving real-world problems through innovation."
+  "Hackathon winner, competitive programmer, and technology enthusiast passionate about solving real-world problems through innovation.",
 ];
 
 export const aboutIntro =
@@ -43,6 +45,8 @@ export const interests = [
 export type Experience = {
   role: string;
   company: string;
+  /** Optional, e.g. "Jun 2025 – Aug 2025". Shown on the timeline when set. */
+  period?: string;
   points: string[];
 };
 
@@ -132,7 +136,7 @@ export const projects: Project[] = [
       "Real-time attendance tracking",
     ],
     links: [
-      { label: "GitHub", href: "https://github.com/guruvishal1005", variant: "primary" },
+      { label: "GitHub profile", href: "https://github.com/guruvishal1005", variant: "primary" },
     ],
   },
   {
@@ -216,10 +220,11 @@ export const skillGroups: SkillGroup[] = [
     title: "Blockchain & Web3",
     items: ["Solidity", "Ethereum", "Smart Contracts", "Hardhat", "IPFS", "ZKP"],
   },
-  
 ];
 
-export const achievements = [
+export type Achievement = { icon: "trophy" | "code" | "rocket"; text: string };
+
+export const achievements: Achievement[] = [
   { icon: "trophy", text: "2× National-Level Hackathon Winner" },
   {
     icon: "trophy",
