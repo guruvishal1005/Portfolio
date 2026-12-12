@@ -18,9 +18,9 @@ export default function Home() {
       <main id="main" className="overflow-x-hidden pb-4">
         <Hero />
         <Quote />
+        <Experience />
         <Projects />
         <Skills />
-        <Experience />
         <About />
         <Achievements />
         <Contact />

@@ -1,6 +1,6 @@
-import { achievements, type Achievement } from "@/data/portfolio";
+import { achievements, certificates, type Achievement } from "@/data/portfolio";
 import SectionHeader from "./SectionHeader";
-import { CodeIcon, RocketIcon, TrophyIcon } from "./icons";
+import { BadgeIcon, CodeIcon, RocketIcon, TrophyIcon } from "./icons";
 
 const iconMap: Record<Achievement["icon"], typeof TrophyIcon> = {
   trophy: TrophyIcon,
@@ -28,6 +28,24 @@ export default function Achievements() {
             </li>
           );
         })}
+      </ul>
+
+      <h3 className="mt-12 text-lg font-semibold text-white">
+        <span className="text-accent">#</span>certifications
+      </h3>
+      <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {certificates.map((cert) => (
+          <li
+            key={cert.name}
+            className="flex items-start gap-3 border border-gray/40 p-4 transition-colors hover:border-accent/70"
+          >
+            <BadgeIcon className="mt-0.5 h-5 w-5 shrink-0 text-accent" />
+            <div>
+              <p className="text-sm text-white">{cert.name}</p>
+              <p className="mt-1 text-xs text-gray">{cert.issuer}</p>
+            </div>
+          </li>
+        ))}
       </ul>
     </section>
   );

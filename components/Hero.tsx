@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { profile } from "@/data/portfolio";
 import { DotsGrid, OverlappingSquares } from "./Decorations";
+import { DownloadIcon } from "./icons";
 import TypedRoles from "./TypedRoles";
 
 export default function Hero() {
@@ -16,7 +17,8 @@ export default function Hero() {
           </p>
           <h1 className="mt-4 text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-[2.6rem]">
             {profile.name} is a{" "}
-            <span className="text-accent">{profile.heroLeadHighlight}</span> &amp;{" "}
+            <span className="text-accent">{profile.heroLeadHighlight}</span>{" "}
+            &amp;{" "}
             <span className="text-accent">{profile.heroLeadHighlight2}</span>
           </h1>
           <p className="mt-6 max-w-xl text-gray">{profile.tagline}</p>
@@ -25,13 +27,17 @@ export default function Hero() {
             <a href="#contacts" className="btn-outline">
               Contact me
             </a>
+            <a href={profile.resume} download className="btn-ghost">
+              <DownloadIcon className="h-4 w-4" />
+              Download resume
+            </a>
             <a
               href={profile.socials.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-ghost"
+              className="text-sm text-gray underline-offset-4 transition-colors hover:text-white hover:underline"
             >
-              View GitHub
+              GitHub ~~&gt;
             </a>
           </div>
         </div>

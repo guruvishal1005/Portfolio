@@ -6,6 +6,7 @@ import {
   InstagramIcon,
   LinkedInIcon,
   LocationIcon,
+  DownloadIcon,
   MailIcon,
 } from "./icons";
 
@@ -20,15 +21,17 @@ export default function Contact() {
         <div className="relative z-10">
           <p className="text-gray">{personalStatement}</p>
           <p className="mt-4 text-gray">
-            I&apos;m open to collaborations, internships, and interesting
-            problems. Feel free to reach out — I&apos;ll get back to you.
+            Feel free to reach out. I&apos;ll get back to you.
           </p>
-          <a
-            href={`mailto:${profile.email}`}
-            className="btn-outline mt-6"
-          >
-            Send me an email
-          </a>
+          <div className="mt-6 flex flex-wrap gap-4">
+            <a href={`mailto:${profile.email}`} className="btn-outline">
+              Send me an email
+            </a>
+            <a href={profile.resume} download className="btn-ghost">
+              <DownloadIcon className="h-4 w-4" />
+              Resume (PDF)
+            </a>
+          </div>
         </div>
 
         <div className="relative z-10 w-full max-w-sm justify-self-start border border-gray/50 p-5 lg:justify-self-end">

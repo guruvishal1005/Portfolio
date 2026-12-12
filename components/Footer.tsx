@@ -25,7 +25,7 @@ export default function Footer() {
               </a>
             </div>
             <p className="mt-3 text-sm text-gray">
-              Software Engineer, AI Engineer &amp; Cybersecurity Researcher.
+              Cybersecurity Engineer &amp; Threat Intelligence Analyst.
             </p>
           </div>
 

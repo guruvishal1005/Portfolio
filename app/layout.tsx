@@ -9,10 +9,10 @@ const firaCode = Fira_Code({
   display: "swap",
 });
 
-const title = "Guru Vishal | Software Engineer & Cybersecurity Researcher";
-const ogAlt = `${profile.name}: Software Engineer & Cybersecurity Researcher`;
+const title = "Guru Vishal | Cybersecurity Engineer & Threat Intelligence Analyst";
+const ogAlt = `${profile.name}: Cybersecurity Engineer & Threat Intelligence Analyst`;
 const description =
-  "Portfolio of Guru Vishal, a Software Engineer, AI Engineer and Cybersecurity Researcher from Chennai building production-grade software, AI-powered systems and security solutions.";
+  "Portfolio of Guru Vishal, a Cybersecurity Engineer and Threat Intelligence Analyst from Chennai who tracks ransomware groups, writes threat reports and builds security automation.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -20,11 +20,12 @@ export const metadata: Metadata = {
   description,
   keywords: [
     "Guru Vishal",
-    "Software Engineer",
-    "AI Engineer",
-    "Cybersecurity Researcher",
-    "Threat Intelligence",
-    "Full Stack Developer",
+    "Cybersecurity Engineer",
+    "Threat Intelligence Analyst",
+    "Cyber Threat Intelligence",
+    "Ransomware Research",
+    "Security Researcher",
+    "Digital Forensics",
     "Portfolio",
   ],
   authors: [{ name: profile.name, url: siteUrl }],
@@ -59,7 +60,8 @@ const personJsonLd = {
   name: profile.name,
   url: siteUrl,
   image: `${siteUrl}/profile-hero.webp`,
-  jobTitle: profile.roles.join(", "),
+  jobTitle: profile.roles[0],
+  knowsAbout: ["Cyber Threat Intelligence", "Ransomware", "OSINT", "Digital Forensics", "Security Automation"],
   address: { "@type": "PostalAddress", addressLocality: "Chennai", addressCountry: "IN" },
   sameAs: Object.values(profile.socials),
 };

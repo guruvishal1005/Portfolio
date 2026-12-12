@@ -57,3 +57,8 @@ LinkedIn, WhatsApp, X and similar. Experience entries take an optional `period`
 (for example `"Jun 2025 – Aug 2025"`) in `data/portfolio.ts`.
 
 
+
+`public/guru-vishal-resume.pdf` is the resume behind the "Download resume"
+buttons (path set in `profile.resume`). It is the public copy, so keep the phone
+number out of it when you replace it. Certifications live in `certificates` in
+`data/portfolio.ts`.

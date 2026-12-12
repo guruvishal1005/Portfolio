@@ -3,13 +3,20 @@ export const siteUrl = "https://www.guruvishal.com";
 export const profile = {
   name: "Guru Vishal",
   shortName: "Vishal",
-  roles: ["Software Engineer", "AI Engineer", "Cybersecurity Researcher"],
+  roles: [
+    "Cybersecurity Engineer",
+    "Threat Intelligence Analyst",
+    "Security Researcher",
+    "Secure Software Developer",
+  ],
+  /** Public copy of the resume, without the phone number. */
+  resume: "/guru-vishal-resume.pdf",
   location: "Chennai, India",
   email: "gprsguru1777@gmail.com",
   tagline:
-    "Building production-grade software, AI-powered systems, and cybersecurity solutions that solve real-world problems.",
-  heroLeadHighlight: "Software Engineer",
-  heroLeadHighlight2: "Cybersecurity Researcher",
+    "Tracking ransomware groups and threat actors, turning raw intelligence into actionable guidance, and building the secure software and automation that make it scale.",
+  heroLeadHighlight: "Cybersecurity Engineer",
+  heroLeadHighlight2: "Threat Intelligence Analyst",
   currentlyWorkingOn: "CONTEXTA",
   socials: {
     github: "https://github.com/guruvishal1005",
@@ -24,22 +31,23 @@ export const quote = {
 };
 
 export const aboutParagraphs = [
-  "Software Engineer focused on building scalable applications, AI-driven products, and secure digital solutions.",
-  "Skilled in full-stack development, AI, cybersecurity, and modern software engineering.",
-  "Hackathon winner, competitive programmer, and technology enthusiast passionate about solving real-world problems through innovation.",
+  "Cybersecurity engineer focused on threat intelligence: dark web monitoring, OSINT, IOC and CVE analysis, and profiling the tactics and infrastructure of ransomware groups.",
+  "I back the research with engineering, building CTI collectors, IOC enrichment pipelines and AI-driven SOC tooling, and I ship secure full-stack software end to end.",
+  "1st place at the CyberShield 2026 Hackathon (MeitY), 2× national-level hackathon winner, and top 10% globally on LeetCode.",
 ];
 
 export const aboutIntro =
-  "Currently pursuing a Bachelor's degree in Computer Science Engineering (Cyber Security) at Chennai Institute of Technology. I specialize in full-stack development, AI-driven applications, cybersecurity research, and system architecture, with experience leading development teams and delivering production-ready software for industry and academic organizations.";
+  "I'm pursuing a B.E. in Computer Science and Engineering (Cyber Security) at Chennai Institute of Technology (2024 to 2028, CGPA 8.69). At CyberXTron Technologies I track ransomware groups and write threat reports, advisories and research blogs, and I build the tools that collect and enrich the intelligence behind them.";
 
 export const interests = [
-  "Software Engineering",
-  "Artificial Intelligence & Agentic Systems",
-  "Cybersecurity & Threat Intelligence",
-  "Full Stack Development",
-  "Cloud & DevOps",
-  "Blockchain & Web3",
-  "System Design & Architecture",
+  "Cyber Threat Intelligence",
+  "Ransomware & Threat Actor Research",
+  "Dark Web & OSINT Investigations",
+  "Vulnerability & CVE Analysis",
+  "Digital Forensics & Incident Response",
+  "Security Automation & Detection Engineering",
+  "Secure Software Development",
+  "AI for Security Operations",
 ];
 
 export type Experience = {
@@ -52,19 +60,23 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    role: "Full Stack Developer Intern",
-    company: "Universiti Sains Islam Malaysia (USIM)",
+    role: "Cybersecurity Engineer Intern",
+    company: "CyberXTron Technologies, Chennai",
+    period: "Nov 2025 – Present",
     points: [
-      "Led a 4-member engineering team in delivering production-ready software solutions for industry and organizational stakeholders.",
-      "Architected, developed, tested, and deployed scalable full-stack applications and RESTful APIs while implementing CI/CD pipelines and automated deployment workflows.",
+      "Tracked 15+ ransomware groups and threat actors through dark web monitoring, OSINT and IOC analysis, profiling their tactics, targets and infrastructure to support proactive threat detection.",
+      "Authored 50+ technical threat reports, advisories and research blogs on ransomware campaigns, attack techniques and critical vulnerabilities, turning raw intelligence into actionable guidance for security teams.",
+      "Engineered Python-based CTI collectors and an artifact-classification pipeline that passively harvest underground forum and paste-site data, extract IOCs and stream them through RabbitMQ queues with full provenance.",
+      "Automated validation of thousands of IOCs against threat-intelligence reputation APIs and built a Playwright-driven enrichment service that syncs alert sources and evidence into Elasticsearch, replacing manual analyst lookups.",
     ],
   },
   {
-    role: "Threat Analyst Intern",
-    company: "CyberXTron Technologies",
+    role: "Full Stack Developer Intern",
+    company: "Universiti Sains Islam Malaysia (USIM), Malaysia",
+    period: "Jan 2026 – Jul 2026",
     points: [
-      "Researched ransomware groups, cybercriminal ecosystems, and emerging threat actors through dark web monitoring, threat intelligence analysis, and IOC tracking.",
-      "Produced technical threat reports and blogs on ransomware operations, attack methodologies, vulnerabilities, and the evolving cyber threat landscape.",
+      "Led a 4-member engineering team through the design, development and delivery of a production application shipped to university and industry stakeholders, owning architecture and delivery end to end.",
+      "Designed and deployed scalable full-stack applications and RESTful APIs, implementing CI/CD pipelines and automated workflows to deliver secure, reliable and maintainable software.",
     ],
   },
 ];
@@ -85,15 +97,14 @@ export const projects: Project[] = [
     subtitle:
       "Autonomous Context-Aware Threat Intelligence & Business Risk Platform",
     description:
-      "An enterprise-grade Security Operations Center (SOC) platform combining AI-powered multi-agent systems, machine learning, digital twin simulations, and blockchain-backed audit trails for contextual threat intelligence and business risk assessment.",
-    tags: ["AI Agents", "Machine Learning", "Blockchain", "SOC"],
+      "An AI-driven SOC platform where an orchestrator coordinates 5 specialized LLM agents (intel, analysis, forensics, business, response), ingesting live CISA KEV and NVD CVE feeds and automating playbook-driven incident response.",
+    tags: ["Python", "FastAPI", "Next.js", "PostgreSQL", "Gemini", "NetworkX"],
     highlights: [
-      "AI-powered multi-agent threat analysis",
-      "Business-Weighted Vulnerability Scoring (BWVS)",
+      "Multi-agent threat analysis across intel, forensics and response",
+      "Live CISA KEV and NVD CVE ingestion",
+      "Business-Weighted Vulnerability Scoring (BWVS) beyond CVSS",
       "Digital twin attack path simulation",
-      "Blockchain-based immutable audit logging",
-      "Automated incident response workflows",
-      "Real-time CVE intelligence integration",
+      "Blockchain audit ledger for forensic traceability",
     ],
     featured: true,
     links: [
@@ -101,19 +112,59 @@ export const projects: Project[] = [
     ],
   },
   {
+    title: "CYBERTRACE",
+    subtitle: "AI-Assisted Digital Evidence Management & Forensic Investigation Platform",
+    description:
+      "A full-lifecycle forensic platform covering evidence acquisition, encrypted storage, explainable IOC correlation, timeline reconstruction and signed forensic reports.",
+    tags: ["FastAPI", "React", "TypeScript", "PostgreSQL", "Docker"],
+    highlights: [
+      "AES-256-GCM encrypted evidence storage",
+      "SHA-256 hash-chained, append-only chain of custody",
+      "Explainable IOC correlation and timeline reconstruction",
+      "Ed25519-signed forensic reports",
+      "RBAC with row-level scoping, Argon2id and rate-limited login",
+    ],
+    featured: true,
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/guruvishal1005/AI-Powered-DEMS",
+        variant: "primary",
+      },
+    ],
+  },
+  {
+    title: "CyberScan 1005",
+    subtitle: "Multithreaded network port scanner",
+    description:
+      "A multithreaded network port scanner with banner grabbing, service detection and basic vulnerability checks.",
+    tags: ["Python", "Socket Programming", "Networking"],
+    highlights: [
+      "Concurrent scanning engine",
+      "Banner grabbing and service detection",
+      "Basic vulnerability checks",
+      "CIDR network support",
+    ],
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/guruvishal1005/CyberScan-1005",
+        variant: "primary",
+      },
+    ],
+  },
+  {
     title: "Lendora AI",
     subtitle: "AI-Powered Decentralized Lending Protocol",
     description:
-      "A next-generation DeFi lending platform leveraging AI agents and zero-knowledge proofs to automate loan negotiations while preserving user privacy.",
-    tags: ["AI Agents", "Solidity", "ZKP", "React Three Fiber"],
+      "A DeFi lending protocol where autonomous CrewAI agents (Llama 3) negotiate loan terms in real time, with privacy-preserving credit scoring via zero-knowledge proofs and Solidity contracts settling on Ethereum Layer-2.",
+    tags: ["Solidity", "Circom", "CrewAI", "FastAPI", "React"],
     highlights: [
       "Autonomous AI loan negotiation agents",
-      "Zero-Knowledge credit scoring",
+      "Zero-knowledge credit scoring (Circom, SnarkJS)",
       "Ethereum Layer-2 settlement",
       "Privacy-preserving financial verification",
-      "React Three Fiber 3D dashboard",
     ],
-    featured: true,
     links: [
       {
         label: "GitHub",
@@ -126,35 +177,18 @@ export const projects: Project[] = [
     title: "College Attendance System",
     subtitle: "Smart, secure attendance management",
     description:
-      "A production-ready smart attendance platform utilizing location verification, QR authentication, and facial recognition for secure attendance management.",
+      "A smart attendance platform using location verification, QR authentication and facial recognition for secure attendance management.",
     tags: ["MERN", "Face Recognition", "Geolocation"],
     highlights: [
       "Dynamic QR authentication",
       "Geolocation verification",
       "Face recognition integration",
       "Role-based access control",
-      "Real-time attendance tracking",
-    ],
-    links: [
-      { label: "GitHub profile", href: "https://github.com/guruvishal1005", variant: "primary" },
-    ],
-  },
-  {
-    title: "CyberScan 1005",
-    subtitle: "Multithreaded network port scanner",
-    description:
-      "A multithreaded network port scanner developed for security professionals and learners, with banner grabbing and simple vulnerability detection.",
-    tags: ["Python", "Networking", "Security"],
-    highlights: [
-      "Concurrent scanning engine",
-      "CIDR network support",
-      "Customizable scan configurations",
-      "Performance-optimized architecture",
     ],
     links: [
       {
         label: "GitHub",
-        href: "https://github.com/guruvishal1005/CyberScan-1005",
+        href: "https://github.com/guruvishal1005/college-attendance",
         variant: "primary",
       },
     ],
@@ -168,53 +202,62 @@ export type SkillGroup = {
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Languages",
-    items: ["Python", "JavaScript", "TypeScript", "C++", "SQL"],
-  },
-  {
-    title: "Web Development",
+    title: "Threat Intelligence",
     items: [
-      "React.js",
-      "Next.js",
-      "Node.js",
-      "Express.js",
-      "FastAPI",
-      "HTML5",
-      "CSS3",
-      "Tailwind CSS",
-      "REST APIs",
-    ],
-  },
-  {
-    title: "Cybersecurity",
-    items: [
-      "Threat Intelligence",
-      "Vulnerability Assessment",
-      "IOC Analysis",
-      "CVE Analysis",
-      "OSINT",
+      "Ransomware & Threat Actor Tracking",
       "Dark Web Monitoring",
+      "OSINT",
+      "IOC Analysis & Enrichment",
+      "CVE Analysis",
+      "Threat Reports & Advisories",
     ],
   },
   {
-    title: "Databases",
-    items: ["MongoDB", "PostgreSQL"],
+    title: "Security Operations",
+    items: [
+      "Penetration Testing",
+      "Digital Forensics",
+      "Vulnerability Assessment",
+      "Incident Response",
+      "Elasticsearch",
+    ],
+  },
+  {
+    title: "Security Automation",
+    items: ["Python", "CTI Collectors", "RabbitMQ", "Playwright", "REST APIs"],
+  },
+  {
+    title: "Languages",
+    items: ["Python", "C++", "JavaScript", "TypeScript", "SQL"],
   },
   {
     title: "AI & Machine Learning",
     items: [
-      "Machine Learning",
       "LLMs",
       "Agentic AI",
       "Multi-Agent Orchestration",
       "NLP",
-      "AI Agents",
       "RAG",
     ],
   },
   {
+    title: "Secure Development",
+    items: [
+      "FastAPI",
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "Tailwind CSS",
+    ],
+  },
+  {
+    title: "Databases",
+    items: ["PostgreSQL", "MongoDB", "Elasticsearch"],
+  },
+  {
     title: "DevOps & Tools",
-    items: ["Docker", "Git", "GitHub Actions", "CI/CD", "Linux", "Postman"],
+    items: ["Docker", "Linux", "Git", "GitHub Actions", "CI/CD", "Postman"],
   },
   {
     title: "Blockchain & Web3",
@@ -225,17 +268,24 @@ export const skillGroups: SkillGroup[] = [
 export type Achievement = { icon: "trophy" | "code" | "rocket"; text: string };
 
 export const achievements: Achievement[] = [
-  { icon: "trophy", text: "2× National-Level Hackathon Winner" },
   {
     icon: "trophy",
-    text: "Winner of CyberShield 2026 Hackathon — Ministry of Electronics and Information Technology",
+    text: "1st Place, CyberShield 2026 Hackathon, organized by MeitY, Government of India",
   },
-  { icon: "code", text: "Top 10% Global Ranking on LeetCode" },
-  {
-    icon: "rocket",
-    text: "Led development teams delivering production-grade software solutions",
-  },
+  { icon: "trophy", text: "2× National-Level Hackathon Winner" },
+  { icon: "rocket", text: "50+ threat reports, advisories and research blogs published" },
+  { icon: "code", text: "Top 10% globally on LeetCode" },
+];
+
+export type Certificate = { name: string; issuer: string };
+
+export const certificates: Certificate[] = [
+  { name: "CyberOps Associate", issuer: "Cisco" },
+  { name: "Google Cybersecurity Professional Certificate", issuer: "Google (Coursera)" },
+  { name: "Introduction to Networks", issuer: "Cisco" },
+  { name: "Introduction to Cybersecurity", issuer: "Cisco" },
+  { name: "MongoDB Basics for Students", issuer: "MongoDB" },
 ];
 
 export const personalStatement =
-  "I enjoy solving complex engineering problems at the intersection of software, AI, and cybersecurity. My goal is to build intelligent, secure, and scalable systems that create meaningful real-world impact.";
+  "I enjoy hunting down how threat actors operate and building the tooling that turns that research into defense. I'm open to roles and collaborations in threat intelligence, security research and security engineering.";

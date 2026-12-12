@@ -6,9 +6,9 @@ import { CloseIcon, LogoMark, MenuIcon } from "./icons";
 
 const navLinks = [
   { label: "home", id: "home" },
+  { label: "experience", id: "experience" },
   { label: "projects", id: "projects" },
   { label: "skills", id: "skills" },
-  { label: "experience", id: "experience" },
   { label: "about-me", id: "about-me" },
   { label: "achievements", id: "achievements" },
   { label: "contacts", id: "contacts" },
