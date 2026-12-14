@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { LogoMark } from "@/components/icons";
+import BrandLogo from "@/components/BrandLogo";
 import { DotsGrid } from "@/components/Decorations";
 
 export const metadata: Metadata = {
@@ -15,9 +15,8 @@ export default function NotFound() {
       className="container-px relative flex min-h-screen flex-col items-start justify-center"
     >
       <DotsGrid className="absolute right-10 top-24 hidden h-20 w-28 sm:block" />
-      <Link href="/" className="flex items-center gap-2 font-bold text-white">
-        <LogoMark className="h-5 w-5 text-accent" />
-        Vishal
+      <Link href="/" className="flex items-center">
+        <BrandLogo />
       </Link>
       <p className="mt-10 text-sm text-gray">
         <span className="text-accent">~$</span> cd {"<this page>"}
