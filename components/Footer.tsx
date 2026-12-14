@@ -1,9 +1,9 @@
 import { profile } from "@/data/portfolio";
+import BrandLogo from "./BrandLogo";
 import {
   GitHubIcon,
   InstagramIcon,
   LinkedInIcon,
-  LogoMark,
 } from "./icons";
 
 export default function Footer() {
@@ -12,11 +12,8 @@ export default function Footer() {
       <div className="container-px py-10">
         <div className="flex flex-col gap-8 sm:flex-row sm:justify-between">
           <div className="max-w-sm">
-            <div className="flex items-center gap-3">
-              <span className="flex items-center gap-2 text-base font-bold text-white">
-                <LogoMark className="h-5 w-5 text-accent" />
-                {profile.shortName}
-              </span>
+            <div className="flex flex-wrap items-center gap-3">
+              <BrandLogo height={28} />
               <a
                 href={`mailto:${profile.email}`}
                 className="text-sm text-gray transition-colors hover:text-white"

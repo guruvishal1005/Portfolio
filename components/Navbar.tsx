@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { profile } from "@/data/portfolio";
-import { CloseIcon, LogoMark, MenuIcon } from "./icons";
+import BrandLogo from "./BrandLogo";
+import { CloseIcon, MenuIcon } from "./icons";
 
 const navLinks = [
   { label: "home", id: "home" },
@@ -73,12 +73,8 @@ export default function Navbar() {
           aria-label="Main"
           className="container-px flex h-[72px] items-center justify-between"
         >
-          <a
-            href="#home"
-            className="flex items-center gap-2 text-base font-bold text-white"
-          >
-            <LogoMark className="h-5 w-5 text-accent" />
-            {profile.shortName}
+          <a href="#home" className="flex items-center">
+            <BrandLogo priority />
           </a>
 
           <ul className="hidden items-center gap-6 lg:flex">
@@ -125,9 +121,8 @@ export default function Navbar() {
         }`}
       >
         <div className="container-px flex h-[72px] items-center justify-between">
-          <span className="flex items-center gap-2 text-base font-bold text-white">
-            <LogoMark className="h-5 w-5 text-accent" />
-            {profile.shortName}
+          <span className="flex items-center">
+            <BrandLogo />
           </span>
           <button
             type="button"

@@ -76,19 +76,6 @@ export function CloseIcon(props: IconProps) {
   );
 }
 
-export function LogoMark(props: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" {...props}>
-      <path
-        d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9Z"
-        stroke="currentColor"
-        strokeWidth={1.6}
-      />
-      <path d="M9 9h6M9 12h6M9 15h4" stroke="currentColor" strokeWidth={1.6} />
-    </svg>
-  );
-}
-
 export function TrophyIcon(props: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
