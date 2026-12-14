@@ -4,6 +4,7 @@ import {
   GitHubIcon,
   InstagramIcon,
   LinkedInIcon,
+  XIcon,
 } from "./icons";
 
 export default function Footer() {
@@ -46,6 +47,15 @@ export default function Footer() {
                 className="text-gray transition-colors hover:text-white"
               >
                 <LinkedInIcon className="h-6 w-6" />
+              </a>
+              <a
+                href={profile.socials.x}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X"
+                className="text-gray transition-colors hover:text-white"
+              >
+                <XIcon className="h-6 w-6" />
               </a>
               <a
                 href={profile.socials.instagram}

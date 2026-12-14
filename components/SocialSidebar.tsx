@@ -1,10 +1,11 @@
 import { profile } from "@/data/portfolio";
-import { GitHubIcon, InstagramIcon, LinkedInIcon } from "./icons";
+import { GitHubIcon, InstagramIcon, LinkedInIcon, XIcon } from "./icons";
 
 export default function SocialSidebar() {
   const links = [
     { href: profile.socials.github, label: "GitHub", Icon: GitHubIcon },
     { href: profile.socials.linkedin, label: "LinkedIn", Icon: LinkedInIcon },
+    { href: profile.socials.x, label: "X", Icon: XIcon },
     { href: profile.socials.instagram, label: "Instagram", Icon: InstagramIcon },
   ];
 
