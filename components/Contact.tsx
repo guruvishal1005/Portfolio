@@ -5,6 +5,7 @@ import {
   GitHubIcon,
   InstagramIcon,
   LinkedInIcon,
+  XIcon,
   LocationIcon,
   DownloadIcon,
   MailIcon,
@@ -59,6 +60,17 @@ export default function Contact() {
               >
                 <LinkedInIcon className="h-5 w-5 text-accent" />
                 guruvishal-sr
+              </a>
+            </li>
+            <li>
+              <a
+                href={profile.socials.x}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-gray transition-colors hover:text-white"
+              >
+                <XIcon className="h-5 w-5 text-accent" />
+                guruvishalsr
               </a>
             </li>
             <li>

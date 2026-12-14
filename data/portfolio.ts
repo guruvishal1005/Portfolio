@@ -21,6 +21,7 @@ export const profile = {
   socials: {
     github: "https://github.com/guruvishal1005",
     linkedin: "https://www.linkedin.com/in/guruvishal-sr/",
+    x: "https://x.com/guruvishalsr",
     instagram: "https://www.instagram.com/guru.vishal10/",
   },
 };
